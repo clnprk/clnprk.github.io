@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="경기도 고양시 덕양구 신원동 주어진의 공인중개사 사무소" />
+  <title>주어진의 공인중개사 사무소</title>
+  <style>
+    :root { --ink:#172b27; --muted:#687772; --green:#315e50; --cream:#f6f5ef; --line:#e6e8e1; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; background:#fff; }
+    a { color:inherit; text-decoration:none; }
+    .topbar { height:78px; display:flex; align-items:center; justify-content:space-between; max-width:1180px; padding:0 28px; margin:auto; }
+    .brand { font-size:19px; font-weight:800; letter-spacing:-.8px; }
+    .brand small { display:block; margin-top:4px; color:var(--muted); font-size:10px; font-weight:500; letter-spacing:2px; }
+    nav { display:flex; gap:34px; color:#52615b; font-size:13px; }
+    .nav-cta { padding:12px 18px; border:1px solid #cbd5ce; border-radius:3px; font-size:12px; font-weight:700; }
+    .hero { min-height:620px; display:grid; grid-template-columns:1fr 1fr; background:var(--cream); }
+    .hero-copy { display:flex; flex-direction:column; justify-content:center; padding:80px max(48px, calc((100vw - 1124px)/2)); padding-right:48px; }
+    .eyebrow { color:var(--green); font-size:11px; font-weight:800; letter-spacing:3px; margin-bottom:25px; }
+    h1 { margin:0; font-size:clamp(38px,4.5vw,62px); line-height:1.22; letter-spacing:-2.8px; font-weight:750; }
+    h1 span { color:var(--green); }
+    .intro { max-width:430px; margin:25px 0 34px; color:#66736d; font-size:15px; line-height:1.9; word-break:keep-all; }
+    .actions { display:flex; gap:12px; align-items:center; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:3px; font-size:13px; font-weight:700; }
+    .button.primary { background:var(--green); color:#fff; }
+    .button.secondary { border:1px solid #cbd5ce; color:var(--ink); }
+    .hero-visual { position:relative; min-height:520px; overflow:hidden; background:linear-gradient(145deg,#c9d2c7,#879c8d 55%,#526d60); }
+    .hero-visual:before { content:""; position:absolute; width:78%; height:76%; right:8%; top:12%; border:1px solid rgba(255,255,255,.42); }
+    .building { position:absolute; inset:17% 13% 0 18%; background:linear-gradient(90deg,#e6e2d5 0 48%,#d5d1c4 48% 100%); clip-path:polygon(12% 15%,88% 0,100% 100%,0 100%); box-shadow:0 25px 50px #263b3040; }
+    .building:before { content:""; position:absolute; inset:15% 12% 0; background:repeating-linear-gradient(90deg,transparent 0 18%,#71877b 18% 19%,transparent 19% 36%), repeating-linear-gradient(0deg,transparent 0 19%,#9eaa9d 19% 20%,transparent 20% 39%); opacity:.8; }
+    .building:after { content:"REAL ESTATE"; position:absolute; top:8%; left:22%; color:#315e50; font-size:clamp(10px,1.2vw,15px); letter-spacing:4px; font-weight:800; }
+    .sun { position:absolute; width:150px; height:150px; border-radius:50%; background:#f3ead5; top:12%; right:15%; opacity:.85; }
+    .visual-label { position:absolute; left:8%; bottom:8%; color:#fff; font-size:11px; letter-spacing:2px; }
+    .trust { max-width:1124px; margin:auto; padding:72px 28px 82px; text-align:center; }
+    .trust h2 { margin:0 0 13px; font-size:25px; letter-spacing:-1px; }
+    .trust p { margin:0; color:var(--muted); font-size:14px; line-height:1.8; }
+    .feature-row { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:42px; text-align:left; }
+    .feature { padding:25px 24px; border:1px solid var(--line); min-height:130px; }
+    .feature b { display:block; margin-bottom:10px; font-size:14px; }
+    .feature span { color:var(--muted); font-size:12px; line-height:1.7; }
+    footer { background:#203a31; color:#fff; padding:30px max(28px, calc((100vw - 1124px)/2)); display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    footer strong { font-size:14px; } footer span { color:#c3d0c8; font-size:11px; }
+    @media(max-width:760px) {
+      .topbar { height:68px; padding:0 20px; } nav { display:none; } .nav-cta { padding:10px 12px; }
+      .hero { grid-template-columns:1fr; } .hero-copy { padding:68px 25px 55px; } .hero-visual { min-height:340px; }
+      .feature-row { grid-template-columns:1fr; gap:10px; } .trust { padding:58px 22px; }
+      footer { flex-direction:column; align-items:flex-start; padding:28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">주어진의 공인중개사 사무소<small>JOO EOJIN REAL ESTATE</small></a>
+    <nav aria-label="주요 메뉴"><a href="#about">사무소 소개</a><a href="#service">중개 서비스</a><a href="#location">오시는 길</a></nav>
+    <a class="nav-cta" href="#location">상담 문의하기</a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">YOUR TRUSTED REAL ESTATE PARTNER</div>
+        <h1>좋은 집을 찾는 일,<br /><span>좋은 인연</span>에서 시작됩니다.</h1>
+        <p class="intro">고양시 신원동의 주어진의 공인중개사 사무소입니다.<br />고객의 소중한 선택에 진심을 담아 함께하겠습니다.</p>
+        <div class="actions"><a class="button primary" href="#location">상담 문의하기&nbsp; →</a><a class="button secondary" href="#about">사무소 알아보기</a></div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="차분한 녹색과 베이지 톤의 건물 일러스트">
+        <div class="sun"></div><div class="building"></div><div class="visual-label">GOYANG · SINWON-DONG</div>
+      </div>
+    </section>
+
+    <section class="trust" id="about">
+      <h2>고객의 입장에서, 한 번 더 생각합니다.</h2>
+      <p>처음부터 마지막 순간까지, 편안하고 믿을 수 있는 부동산 상담을 약속합니다.</p>
+      <div class="feature-row" id="service">
+        <div class="feature"><b>01&nbsp; 정확한 상담</b><span>고객의 상황과 조건을 꼼꼼하게 확인하고 안내합니다.</span></div>
+        <div class="feature"><b>02&nbsp; 세심한 중개</b><span>작은 부분도 놓치지 않고 거래 과정을 함께 살핍니다.</span></div>
+        <div class="feature"><b>03&nbsp; 신뢰 중심</b><span>투명하고 정직한 소통으로 믿음을 쌓아갑니다.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="location">
+    <strong>주어진의 공인중개사 사무소</strong>
+    <span>경기도 고양시 덕양구 신원동&nbsp; | &nbsp;대표전화 및 상세 주소는 추후 입력</span>
+  </footer>
+</body>
+</html>
